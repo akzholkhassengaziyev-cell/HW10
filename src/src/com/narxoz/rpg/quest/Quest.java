@@ -1,4 +1,3 @@
-// ======================= QUEST =======================
 package com.narxoz.rpg.quest;
 
 public class Quest {
@@ -31,6 +30,16 @@ public class Quest {
     }
 
     public String getSummary() {
-        return title + " [" + priority + ", reward=" + reward + ", location=" + location + "]";
+        return toString();
+    }
+
+    @Override
+    public String toString() {
+        return "[" + priority + "] "
+                + title
+                + " | Reward: "
+                + reward
+                + " | Location: "
+                + location;
     }
 }

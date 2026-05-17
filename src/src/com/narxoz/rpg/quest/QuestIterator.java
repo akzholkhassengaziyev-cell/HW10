@@ -1,4 +1,6 @@
-package src.com.narxoz.rpg.quest;
+package com.narxoz.rpg.quest;
 
-public class QuestIterator {
+public interface QuestIterator {
+    boolean hasNext();
+    Quest next();
 }
